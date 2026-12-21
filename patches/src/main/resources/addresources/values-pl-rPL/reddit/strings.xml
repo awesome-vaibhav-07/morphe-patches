@@ -96,7 +96,7 @@ Second \"item\" text"</string>
   <!-- layout.navigation.changeStartPagePatch -->
   <string name="morphe_change_start_page_title">Strona startowa</string>
   <string name="morphe_change_start_page_entry_default">Strona główna (domyślna)</string>
-  <string name="morphe_change_start_page_custom_feed">Kanał niestandardowy…</string>
+  <string name="morphe_change_start_page_custom_feed">Własny kanał…</string>
   <!-- layout.bottombar.disableBottomBarAutoHidePatch -->
   <string name="morphe_disable_bottom_bar_auto_hide_title">Utrzymuj widoczność paska podczas przewijania</string>
   <string name="morphe_disable_bottom_bar_auto_hide_summary">Utrzymuje widoczność dolnego paska nawigacji podczas przewijania</string>

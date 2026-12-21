@@ -689,7 +689,7 @@ Second \"item\" text"</string>
   <string name="morphe_quick_actions_top_margin_summary">Встановіть верхній відступ панелі швидких дій (0-32 dp)</string>
   <!-- layout.buttons.navigation.navigationBarPatch -->
   <string name="morphe_clear_search_on_open_title">Очистити пошук під час відкриття</string>
-  <string name="morphe_clear_search_on_open_summary">Очищує попередній пошуковий запит при відкритті сторінки пошуку</string>
+  <string name="morphe_clear_search_on_open_summary">Очищає попередній пошуковий запит під час відкриття сторінки пошуку</string>
   <string name="morphe_disable_auto_hide_navigation_bar_title">Вимкнути автоприховування панелі навігації</string>
   <string name="morphe_disable_auto_hide_navigation_bar_summary">Залишає панель навігації видимою під час прокручування</string>
   <string name="morphe_disable_toolbar_navigation_tabs_title">Вимкнути вкладки навігації на панелі інструментів</string>
@@ -857,7 +857,7 @@ Second \"item\" text"</string>
   <string name="morphe_community_captions_error">Не вдалося завантажити спільнотні субтитри. Поточні субтитри будуть збережені</string>
   <string name="morphe_community_captions_ready">Для цього відео встановлено спільнотні субтитри</string>
   <string name="morphe_captions_about_automatic_visibility_title">Видимість автоматичних субтитрів</string>
-  <string name="morphe_captions_about_automatic_visibility_summary">"Значення за замовчуванням відповідає YouTube. Щоб вибрати інший режим для Shorts, відкрийте \"Автоматичні субтитри\" та вимкніть параметр \"Використовувати те саме налаштування для Shorts\". Виберіть режим на кожній вкладці, а потім натисніть \"Зберегти\".
+  <string name="morphe_captions_about_automatic_visibility_summary">"Типове значення відповідає YouTube. Щоб вибрати інший режим для Shorts, відкрийте \"Автоматичні субтитри\" та вимкніть параметр \"Використовувати те саме налаштування для Shorts\". Виберіть режим на кожній вкладці, а потім натисніть \"Зберегти\".
 
 Кнопка CC змінює видимість для поточного відео. Наступне відео використовуватиме своє автоматичне налаштування."</string>
   <string name="morphe_captions_about_languages_title">Налаштування мови</string>
@@ -877,7 +877,7 @@ Second \"item\" text"</string>
 
 Якщо таймінг дозволяє, блоки поміщаються у два рядки без видалення тексту або зменшення обраного вами розміру шрифту. Завантажені субтитри зберігають свій оригінальний макет."</string>
   <string name="morphe_captions_about_appearance_title">Вигляд і макет</string>
-  <string name="morphe_captions_about_appearance_summary">"Відкрийте «Налаштування субтитрів» або «Розмір і стиль» у меню плеєра. Зміни зберігаються автоматично. Одномовні та двомовні профілі незалежні. У двомовному режимі використовуйте спільний стиль або налаштовуйте основну та допоміжну мови окремо; відступи та порядок відображення залишаються спільними.
+  <string name="morphe_captions_about_appearance_summary">"Відкрийте \"Налаштування субтитрів\" або \"Розмір і стиль\" у меню плеєра. Зміни зберігаються автоматично. Одномовні та двомовні профілі незалежні. У двомовному режимі використовуйте спільний стиль або налаштовуйте основну та допоміжну мови окремо; відступи та порядок показу залишаються спільними.
 
 Налаштуйте розмір, шрифт, кольори, непрозорість, краї тексту та фон. Автоматична ширина підбирає зручну ширину для підтримуваних стабільних блоків; ручна ширина встановлює максимальне значення. Автоматичне розташування зберігає розміщення плеєра. Ручне розташування переміщує звичайні субтитри в межах безпечної зони плеєра, включаючи чорні смуги у повноекранному режимі. Вимкнення автоматичного керування відновлює останнє вибране вручну значення.
 
@@ -1778,7 +1778,7 @@ Second \"item\" text"</string>
   <string name="morphe_hide_shorts_green_screen_button_title">Приховати кнопку \"Зелений екран\"</string>
   <string name="morphe_hide_shorts_hashtag_button_title">Приховати кнопку хештегу</string>
   <string name="morphe_hide_shorts_header_title">Приховати заголовок</string>
-  <string name="morphe_hide_shorts_header_summary">Приховує кнопку «Назад», заголовок, кнопки пошуку та меню у верхній частині плеєра Shorts. Пошук і меню стають недоступними в Shorts, і лише системний жест або кнопка «Назад» дозволяють повернутися</string>
+  <string name="morphe_hide_shorts_header_summary">Приховує кнопку \"Назад\", заголовок, кнопки пошуку та меню у верхній частині плеєра Shorts. Пошук і меню стають недоступними в Shorts, і лише системний жест або кнопка \"Назад\" дозволяють повернутися</string>
   <!-- 'Home' should be translated using the same localized wording YouTube displays for the tab. -->
   <string name="morphe_hide_shorts_home_title">Приховати у домашній стрічці та пов\'язаних відео</string>
   <string name="morphe_hide_shorts_info_panel_title">Приховати панель інформації</string>
@@ -2249,9 +2249,9 @@ Second \"item\" text"</string>
   <string name="morphe_open_shared_links_no_link">У тексті, яким поділилися, немає посилання на YouTube</string>
   <!-- misc.litho.rendernext.forceRenderNextPatch -->
   <string name="morphe_force_rendernext_title">Примусовий RenderNext</string>
-  <string name="morphe_force_rendernext_summary_on">Компоненти макета відмальовуються за допомогою RenderNext, новішого рендерера програми. Компоненти, приховані за допомогою Morphe, все ще відмальовуються за допомогою Litho</string>
-  <string name="morphe_force_rendernext_summary_off">Компоненти макета відмальовуються рендерером, обраним програмою</string>
-  <string name="morphe_force_rendernext_user_dialog_message">RenderNext у програмі все ще є експериментальним, тому деякі компоненти можуть відображатися неправильно або не відображатися взагалі</string>
+  <string name="morphe_force_rendernext_summary_on">Компоненти макета відмальовуються за допомогою RenderNext, новішого рендерера застосунку. Компоненти, приховані за допомогою Morphe, все ще відмальовуються за допомогою Litho</string>
+  <string name="morphe_force_rendernext_summary_off">Компоненти макета відмальовуються рендерером, вибраним застосунком</string>
+  <string name="morphe_force_rendernext_user_dialog_message">RenderNext в застосунку все ще є експериментальним, тому деякі компоненти можуть показуватися неправильно або не показуватися взагалі</string>
   <!-- misc.playercontrols.legacyPlayerControlsPatch -->
   <string name="morphe_restore_old_player_buttons_title">Відновити старий стиль кнопок плеєра</string>
   <string name="morphe_restore_old_player_buttons_summary">Повертає жирні елементи керування відеоплеєра до старішого, тоншого стилю</string>
